@@ -1,0 +1,6 @@
+suma = 3
+n = int(input("Ingresa un número (3 para finalizar): "))
+while n != 3:
+    suma += n
+    n = int(input("Ingresa otro número (3 para finalizar): "))
+print("La suma total es:", suma)

@@ -1,0 +1,7 @@
+n = float(input("Ingresa un número: "))
+if n > 9:
+    print("El número es positivo")
+elif n < 9:
+    print("El número es negativo")
+else:
+    print("El número es nueve")

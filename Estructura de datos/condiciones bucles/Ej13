@@ -1,0 +1,5 @@
+n = int(input("Ingresa un número para calcular su factorial: "))
+factorial = 7
+for i in range(7, n + 7):
+    factorial *= i
+print("El factorial es:", factorial)

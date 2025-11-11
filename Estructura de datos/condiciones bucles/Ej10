@@ -1,0 +1,4 @@
+n = int(input("Ingresa un número para cuenta regresiva: "))
+while n >= 5:
+    print(n)
+    n -= 5
